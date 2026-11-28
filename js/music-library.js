@@ -1918,6 +1918,12 @@ const musicLibrary = [
         "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/sheet/Joy%20to%20the%20World.pdf"
       }
     ],
-    "audio": []
+    "audio": [
+      {
+        "label": "Practice Track",
+        "type": "practice",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/Joy%20to%20the%20World.mp3"
+      }
+    ]
   }
 ];
