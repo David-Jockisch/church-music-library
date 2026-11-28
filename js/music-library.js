@@ -1887,22 +1887,7 @@ const musicLibrary = [
       }
     ]
   },
-  {
-    "id": "joy-to-the-world-11-25-26-1-19-pm",
-    "title": "Joy to the World - 11_25_26, 1.19 PM",
-    "composer": "",
-    "tags": [
-      "worship"
-    ],
-    "documents": [],
-    "audio": [
-      {
-        "label": "Practice Track",
-        "type": "practice",
-        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/Joy%20to%20the%20World%20-%2011_25_26%2C%201.19%E2%80%AFPM.mp3"
-      }
-    ]
-  },
+
   {
     "id": "joy-to-the-world",
     "title": "Joy to the World",
