@@ -1887,7 +1887,6 @@ const musicLibrary = [
       }
     ]
   },
-
   {
     "id": "joy-to-the-world",
     "title": "Joy to the World",
@@ -1908,6 +1907,52 @@ const musicLibrary = [
         "label": "Practice Track",
         "type": "practice",
         "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/Joy%20to%20the%20World.mp3"
+      }
+    ]
+  },
+  {
+    "id": "all-the-way-my-savior-leads-me",
+    "title": "All The Way My Savior Leads Me",
+    "composer": "",
+    "tags": [
+      "worship"
+    ],
+    "documents": [
+      {
+        "label": "Sheet Music",
+        "type": "pdf",
+        "sheetType": "sheet",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/sheet/All%20the%20Way%20My%20Savior%20Leads%20Me.pdf"
+      }
+    ],
+    "audio": [
+      {
+        "label": "Practice Track",
+        "type": "practice",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/All%20The%20Way%20My%20Savior%20Leads%20Me.mp3"
+      }
+    ]
+  },
+  {
+    "id": "o-come-all-ye-faithful",
+    "title": "O come all ye faithful",
+    "composer": "",
+    "tags": [
+      "worship"
+    ],
+    "documents": [
+      {
+        "label": "Sheet Music",
+        "type": "pdf",
+        "sheetType": "sheet",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/sheet/O%20Come%20All%20Ye%20Faithful.pdf"
+      }
+    ],
+    "audio": [
+      {
+        "label": "Practice Track",
+        "type": "practice",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/O%20come%20all%20ye%20faithful.mp3"
       }
     ]
   }
