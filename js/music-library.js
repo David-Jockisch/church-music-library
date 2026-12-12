@@ -1955,5 +1955,80 @@ const musicLibrary = [
         "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/O%20come%20all%20ye%20faithful.mp3"
       }
     ]
+  },
+  {
+    "id": "go-tell-it-on-the-mountain",
+    "title": "Go Tell It On The Mountain",
+    "composer": "",
+    "tags": [
+      "worship"
+    ],
+    "documents": [
+      {
+        "label": "Sheet Music",
+        "type": "pdf",
+        "sheetType": "sheet",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/sheet/Go%20Tell%20it%20on%20the%20Mountain.pdf"
+      }
+    ],
+    "audio": [
+      {
+        "label": "Practice Track",
+        "type": "practice",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/Go%20Tell%20It%20On%20The%20Mountain.mp3"
+      }
+    ]
+  },
+  {
+    "id": "hark-the-herald-angels-sing",
+    "title": "Hark the Herald Angels Sing",
+    "composer": "",
+    "tags": [
+      "worship"
+    ],
+    "documents": [
+      {
+        "label": "Sheet Music",
+        "type": "pdf",
+        "sheetType": "sheet",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/sheet/Hark%20the%20Herald%20Angels%20Sing.pdf"
+      }
+    ],
+    "audio": [
+      {
+        "label": "Practice Track",
+        "type": "practice",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/Hark%20the%20Herald%20Angels%20Sing.mp3"
+      }
+    ]
+  },
+  {
+    "id": "i-heard-the-bells-on-christmas-day",
+    "title": "I Heard the Bells on Christmas Day",
+    "composer": "",
+    "tags": [
+      "worship"
+    ],
+    "documents": [
+      {
+        "label": "Bass",
+        "type": "pdf",
+        "sheetType": "bass",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/sheet/I%20Heard%20the%20Bells%20on%20Christmas%20Day%20Bass.pdf"
+      },
+      {
+        "label": "Guitar",
+        "type": "pdf",
+        "sheetType": "guitar",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/sheet/I%20Heard%20the%20Bells%20on%20Christmas%20Day%20Guitar.pdf"
+      }
+    ],
+    "audio": [
+      {
+        "label": "Practice Track",
+        "type": "practice",
+        "file": "https://pub-fcbcb37da7bd41788225327bfdc11248.r2.dev/practice/I%20Heard%20the%20Bells%20on%20Christmas%20Day.mp3"
+      }
+    ]
   }
 ];
