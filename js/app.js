@@ -280,7 +280,7 @@ function showAudioChoices() {
   document.body.classList.add("track-picker-open");
 }
 
-function showSheetChoices(sheets) {
+function showSheetChoices(sheets, onSelect = closeTrackPicker) {
   trackPickerSong.textContent = activeSong.title;
   document.getElementById("trackPickerTitle").textContent = "Choose Sheet Music";
   trackPickerOptions.innerHTML = sheets.map((sheet, index) => `
@@ -296,9 +296,7 @@ function showSheetChoices(sheets) {
   trackPickerOptions.querySelectorAll("[data-sheet-index]").forEach((button) => {
     button.addEventListener("click", () => {
       selectPracticeSheet(sheets[Number(button.dataset.sheetIndex)]);
-      if (document.body.classList.contains("practice-mode")) closeTrackPicker();
-      else if (document.body.dataset.sheetPickerMode === "view") closeTrackPicker();
-      else showAudioChoices();
+      onSelect();
     });
   });
 
@@ -318,7 +316,7 @@ function openTrackPicker() {
   // With one PDF, keep the old fast path. With multiple PDFs, ask which
   // sheet to use before asking which audio track to use.
   if (sheets.length > 1) {
-    showSheetChoices(sheets);
+    showSheetChoices(sheets, showAudioChoices);
     return;
   }
 
@@ -1289,12 +1287,10 @@ window.addEventListener("resize", () => {
 
 viewSheetButton.addEventListener("click", () => {
   if (!activeSong) return;
-  document.body.dataset.sheetPickerMode = "view";
   showSheetChoices((activeSong.documents || []).filter((item) => item.type === "pdf"));
 });
 
 chooseSheetButton.addEventListener("click", () => {
-  document.body.dataset.sheetPickerMode = "practice";
   if (!activeSong) return;
   const sheets = (activeSong.documents || []).filter((item) => item.type === "pdf");
   if (sheets.length > 1) showSheetChoices(sheets);
